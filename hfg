@@ -1,0 +1,36 @@
+✅ Mantap, ketemu!
+File **tes.ps1** ada di:
+
+```
+C:\Users\GANDATEK\Documents\tes.ps1
+```
+
+Jadi kalau mau jalanin script itu, jangan dari `C:\Windows\System32`, tapi langsung panggil pakai **path lengkap** atau **pindah folder dulu**.
+
+---
+
+### 1. Jalankan pakai path lengkap
+
+```powershell
+& "C:\Users\GANDATEK\Documents\tes.ps1"
+```d
+
+### 2. Atau pindah dulu ke folder Documents
+
+```powershell
+cd $HOME\Documents
+.\tes.ps1
+```
+
+---
+
+⚠️ Kalau nanti muncul error **Execution Policy**, artinya PowerShell masih blokir script.
+Solusinya: buka PowerShell sebagai **Administrator**, lalu jalankan:
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+
+---
+
+Mau aku kasih contoh isi **tes.ps1** yang simpel banget (misalnya biar muncul tulisan “Script berhasil jalan”) supaya kamu bisa langsung tes?
